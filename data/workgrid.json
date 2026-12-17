@@ -1,0 +1,133 @@
+{
+  "users": [
+    {
+      "id": "usr-1797059394978",
+      "name": "abdllah al",
+      "email": "you@diu.com",
+      "role": "client",
+      "passwordHash": "e07b0574eddd0c5bef1eb03c42dc20ba:7b1dc4542076859514c89dfdf6e6f43ad70b0f69b5f9a39f7ec043c437bfe060add0da84c5220979761e851c5ae527812287d285e763c0ff58a9888aa58665c0",
+      "createdAt": "2026-12-12T07:09:55.022Z"
+    },
+    {
+      "id": "usr-1797061849446",
+      "name": "hgjgaj",
+      "email": "ahkjgkgbdka@diu.com",
+      "role": "freelancer",
+      "passwordHash": "5db918a349b6a461513f11fd7770fb10:0dbc4ed45c7bf37be76b2eea438405f2fb2d3c86c862f4ecfeb9988227217b549c6f22063f8b085edb0aaff2aab5dfb5fb0106b13e20048554d9f0942ba268a9",
+      "createdAt": "2026-12-12T07:50:49.491Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1",
+      "category": "design",
+      "posted": "5 days ago",
+      "title": "Redesign a clean SaaS dashboard in Figma",
+      "description": "Looking for a product designer to improve the user experience and component hierarchy of our analytics platform.",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Dashboard"
+      ],
+      "budget": "$450 – $700",
+      "proposals": []
+    },
+    {
+      "id": "job-2",
+      "category": "development",
+      "posted": "2 hours ago",
+      "title": "Build a responsive React landing page",
+      "description": "A fast, accessible marketing website with reusable components and a polished mobile layout.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Tailwind"
+      ],
+      "budget": "$800 – $1,200",
+      "proposals": []
+    },
+    {
+      "id": "job-3",
+      "category": "writing",
+      "posted": "1 day ago",
+      "title": "Write website copy for a new tech brand",
+      "description": "Create clear homepage and product page copy for an early-stage software company.",
+      "tags": [
+        "Copywriting",
+        "SEO",
+        "SaaS"
+      ],
+      "budget": "$180 – $300",
+      "proposals": []
+    },
+    {
+      "id": "job-4",
+      "category": "marketing",
+      "posted": "3 hours ago",
+      "title": "Plan a social media campaign for a D2C brand",
+      "description": "Create a 4-week content calendar and ad strategy for a fast-growing consumer brand.",
+      "tags": [
+        "Social Media",
+        "Ads",
+        "Strategy"
+      ],
+      "budget": "$500 – $900",
+      "proposals": []
+    },
+    {
+      "id": "job-5",
+      "category": "business",
+      "posted": "2 days ago",
+      "title": "Build a financial model for a startup pitch",
+      "description": "Create a 3-year revenue and expense model in Excel for an early-stage SaaS startup.",
+      "tags": [
+        "Excel",
+        "Finance",
+        "Modeling"
+      ],
+      "budget": "$600 – $1,000",
+      "proposals": []
+    },
+    {
+      "id": "job-6",
+      "category": "ai",
+      "posted": "6 hours ago",
+      "title": "Fine-tune a customer support chatbot",
+      "description": "Improve responses and tone for an AI support assistant using sample conversations.",
+      "tags": [
+        "AI",
+        "Chatbot",
+        "Prompting"
+      ],
+      "budget": "$700 – $1,100",
+      "proposals": []
+    }
+  ],
+  "workspace": {
+    "projectCode": "#WG-2048",
+    "projectTitle": "Website redesign",
+    "clientName": "Northstar Studio",
+    "escrowHeld": 650,
+    "releasedTotal": 750,
+    "milestones": [
+      {
+        "id": "ms-1",
+        "title": "Discovery & strategy",
+        "amount": 300,
+        "status": "approved"
+      },
+      {
+        "id": "ms-2",
+        "title": "Visual direction",
+        "amount": 450,
+        "status": "approved"
+      },
+      {
+        "id": "ms-3",
+        "title": "Final development",
+        "amount": 650,
+        "status": "in_progress"
+      }
+    ]
+  }
+}

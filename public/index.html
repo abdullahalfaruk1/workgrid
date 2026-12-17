@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" id="metaThemeColor" content="#F4FBF8">
+  <title>Workgrid | Work better, together — Emerald Finance Theme</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="topline">
+    <span><b class="gold-dot">✦</b> &nbsp;A better way to work together <span class="desktop-pill" id="desktopModeBadge" hidden>Desktop App</span></span>
+    <div class="topline-right">
+      <span class="currency-pill" id="currencyRates">
+        <span>1 USD ≈ <strong id="usdBdtRate">119.50</strong> BDT</span>
+        <small id="rateUpdatedTime">Live FX</small>
+      </span>
+      <span class="topline-tagline">Built for independent talent and ambitious teams ↗</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="navbar container">
+      <a class="logo" href="#"><i>▦</i> workgrid<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <nav id="navLinks">
+        <a href="#jobs">Find work</a>
+        <a href="#talent">Find talent</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <button class="nav-link-btn" id="postJobNavBtn" type="button">+ Post a job</button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light theme">
+          <span id="themeIcon">☾</span> <span id="themeLabel">Dark</span>
+        </button>
+        <div class="auth-controls" id="guestControls">
+          <button class="login" id="loginBtn" type="button">Log in</button>
+          <button class="primary small" id="signupBtn" type="button">Get started ↗</button>
+        </div>
+        <div class="user-controls" id="userControls" hidden>
+          <span class="user-badge" id="userBadge">User</span>
+          <button class="login" id="logoutBtn" type="button">Log out</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> THE FREELANCE WORKSPACE</div>
+        <h1>Good work starts<br>with <em>good people.</em></h1>
+        <p class="lead">Find the right talent, land meaningful projects, and keep every detail in one trusted workspace.</p>
+        <form class="searchbar" id="searchForm">
+          <span>⌕</span>
+          <select id="categoryFilter" class="category-filter" aria-label="Filter by category">
+            <option value="">All categories</option>
+            <option value="design">Design &amp; Creative</option>
+            <option value="development">Development &amp; IT</option>
+            <option value="writing">Writing &amp; Content</option>
+            <option value="marketing">Marketing</option>
+            <option value="business">Business</option>
+            <option value="ai">AI Services</option>
+          </select>
+          <input id="jobSearch" type="search" placeholder="Try “UI designer” or “React developer”">
+          <button class="primary" type="submit">Explore jobs ↗</button>
+        </form>
+        <div class="proof">
+          <div class="avatars"><b>JD</b><b>AM</b><b>SK</b><b>+</b></div>
+          <div>
+            <strong>Built for work that matters</strong>
+            <small>One place for projects, people and progress.</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="float-note note-top">
+          <b class="check">✓</b>
+          <div><strong id="heroFloatTitle">Milestone approved</strong><small id="heroFloatSub">Project delivery · Just now</small></div>
+        </div>
+
+        <div class="dashboard">
+          <div class="dash-heading">
+            <div><small>YOUR WORKSPACE</small><h3>Project overview</h3></div>
+            <div class="dash-actions">
+              <button class="mini-reset-btn" id="resetWorkspaceBtn" type="button" title="Reset demo workspace">↺</button>
+              <button class="mini-reset-btn" id="exportWorkspaceBtn" type="button" title="Export Escrow Report">⤓</button>
+              <span class="live">● Live</span>
+            </div>
+          </div>
+          <div class="project">
+            <b class="project-icon">✳</b>
+            <div><strong id="wsProjectTitle">Website redesign</strong><small id="wsProjectMeta">Northstar Studio · #WG-2048</small></div>
+            <span class="status" id="heroProjectStatus">In progress</span>
+          </div>
+          <div class="progress-title"><span>Project progress</span><b id="heroProgressText">72%</b></div>
+          <div class="progress"><i id="heroProgressBar"></i></div>
+          <div class="milestones">
+            <div><b class="done">✓</b><p><strong>Discovery &amp; strategy</strong><small>Completed · $300</small></p></div>
+            <div><b class="done">✓</b><p><strong>Visual direction</strong><small>Approved · $450</small></p></div>
+            <div>
+              <b class="current" id="milestoneThreeBadge">3</b>
+              <p><strong>Final development</strong><small id="milestoneThreeMeta">In progress · $650</small></p>
+              <button class="mini-approve-btn" id="approveMilestoneBtn" type="button">Approve</button>
+            </div>
+          </div>
+          <div class="escrow">
+            <span>♢</span>
+            <div><strong id="escrowTitle">Milestone protected</strong><small id="escrowSub">Funds held securely in escrow</small></div>
+            <b id="escrowAmount">$650</b>
+          </div>
+        </div>
+
+        <div class="float-note note-bottom">
+          <b class="spark">✦</b>
+          <div><strong>Great teamwork!</strong><small>Everything in sync</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats container">
+      <div><strong>One workspace</strong><small>From first message to final delivery</small></div>
+      <div><strong>Clear milestones</strong><small>Know what happens next</small></div>
+      <div><strong>Fair protection</strong><small>Transparent project records</small></div>
+      <div><strong>Made for teams</strong><small>Clients and freelancers together</small></div>
+    </section>
+
+    <section class="section container" id="categories">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">EXPLORE OPPORTUNITIES</div>
+          <h2>Find work that fits <em>your talent.</em></h2>
+          <p>Great projects are out there. Select a category to filter live openings.</p>
+        </div>
+        <button class="link link-button" id="resetFiltersTop" type="button">Browse all jobs ↗</button>
+      </div>
+      <div class="category-grid">
+        <button class="category" type="button" data-filter-category="design"><b>✳</b><strong>Design &amp; Creative</strong><small>1,240+ jobs</small><span>↗</span></button>
+        <button class="category" type="button" data-filter-category="development"><b>⌘</b><strong>Development &amp; IT</strong><small>2,800+ jobs</small><span>↗</span></button>
+        <button class="category" type="button" data-filter-category="writing"><b>◈</b><strong>Writing &amp; Content</strong><small>860+ jobs</small><span>↗</span></button>
+        <button class="category" type="button" data-filter-category="marketing"><b>▧</b><strong>Marketing</strong><small>1,100+ jobs</small><span>↗</span></button>
+        <button class="category" type="button" data-filter-category="business"><b>◎</b><strong>Business</strong><small>540+ jobs</small><span>↗</span></button>
+        <button class="category" type="button" data-filter-category="ai"><b>✦</b><strong>AI Services</strong><small>720+ jobs</small><span>↗</span></button>
+      </div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+      <div class="container section">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">FRESH OPPORTUNITIES</div>
+            <h2>Projects worth <em>your time.</em></h2>
+            <p id="jobsSummaryText">Showing all available opportunities on Workgrid.</p>
+          </div>
+          <div class="jobs-head-actions">
+            <button class="primary small" id="postJobSectionBtn" type="button">+ Post a project</button>
+            <button class="link link-button" id="resetFiltersBtn" type="button">View all projects ↗</button>
+          </div>
+        </div>
+        <div class="job-grid" id="jobGrid"></div>
+        <div class="no-results" id="noResults" hidden>
+          <p>No projects match your current search or category filter.</p>
+          <button class="dark-button" id="clearSearchBtn" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="talent container" id="talent">
+      <div>
+        <div class="eyebrow">FOR CLIENTS &amp; TEAMS</div>
+        <h2>Meet people who<br>make things <em>happen.</em></h2>
+        <p>Discover skilled professionals, compare their work, and build a team you can count on. Keep conversations, contracts and delivery in one place.</p>
+        <ul>
+          <li>✓ &nbsp;Review skills and portfolios</li>
+          <li>✓ &nbsp;Compare proposals with clarity</li>
+          <li>✓ &nbsp;Work together in a shared space</li>
+        </ul>
+        <button class="dark-button" id="openDirectoryBtn" type="button">Explore freelancer profiles ↗</button>
+      </div>
+
+      <div class="talent-art">
+        <div class="profile profile-one" role="button" tabindex="0" data-freelancer-id="maya-chen">
+          <b class="person purple">MC</b>
+          <div><strong>Maya Chen</strong><small>Product Designer</small><span>★ 4.9 · 28 projects</span></div>
+          <label>✓ Verified</label>
+        </div>
+        <div class="center-people">◎<strong>Better together.</strong><small>Click a profile to inspect portfolio</small></div>
+        <div class="profile profile-two" role="button" tabindex="0" data-freelancer-id="ryan-kim">
+          <b class="person orange">RK</b>
+          <div><strong>Ryan Kim</strong><small>Full-stack Developer</small><span>★ 5.0 · 41 projects</span></div>
+          <label>✓ Verified</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="protection" id="protection">
+      <div class="container protection-inner">
+        <div>
+          <div class="eyebrow light">WORK WITH CONFIDENCE</div>
+          <h2>Clarity at every step.<br><em>Protection built in.</em></h2>
+          <p>Agree on the work. Break it into milestones. Keep a clear record of progress, delivery and decisions.</p>
+          <a class="white-button" href="#how">See how it works ↗</a>
+        </div>
+        <div class="protection-list">
+          <div><b>♢</b><section><strong>Milestone-based escrow</strong><small>Funds are held until the agreed review and approval process.</small></section></div>
+          <div><b>▤</b><section><strong>Project conversations</strong><small>Keep important decisions and updates with the project.</small></section></div>
+          <div><b>▦</b><section><strong>One shared workspace</strong><small>Track tasks, files, versions and project activity together.</small></section></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="how">
+      <div class="center-head">
+        <div class="eyebrow">SIMPLE BY DESIGN</div>
+        <h2>From hello to <em>all done.</em></h2>
+        <p>A clear process helps everyone do their best work.</p>
+      </div>
+      <div class="steps">
+        <article><b>01</b><h3>Find your match</h3><p>Clients post a project. Freelancers send proposals that explain their plan and price.</p></article>
+        <article><b>02</b><h3>Agree on the work</h3><p>Choose a freelancer, set the contract and divide the project into clear milestones.</p></article>
+        <article><b>03</b><h3>Make progress</h3><p>Share updates, manage tasks and deliver files in one project workspace.</p></article>
+        <article><b>04</b><h3>Approve &amp; complete</h3><p>Review the work, approve milestones and close the project with a clear record.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="pricing">
+      <div class="center-head">
+        <div class="eyebrow">SIMPLE PRICING</div>
+        <h2>Plans that fit <em>your work.</em></h2>
+        <p>Start free. Upgrade when your projects grow.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <h3>Free</h3>
+          <div class="price">$0<span>/month</span></div>
+          <ul>
+            <li>✓ Up to 3 active projects</li>
+            <li>✓ Basic milestone protection</li>
+            <li>✓ Chat with Grid Assistant</li>
+          </ul>
+          <button class="dark-button plan-btn" type="button" data-plan="Free ($0/month)">Get started free</button>
+        </article>
+        <article class="pricing-card featured">
+          <div class="badge">Most popular</div>
+          <h3>Pro</h3>
+          <div class="price">$19<span>/month</span></div>
+          <ul>
+            <li>✓ Unlimited active projects</li>
+            <li>✓ Advanced escrow &amp; disputes</li>
+            <li>✓ Priority support</li>
+            <li>✓ Team workspaces</li>
+          </ul>
+          <button class="primary plan-btn" type="button" data-plan="Pro ($19/month)">Upgrade to Pro</button>
+        </article>
+        <article class="pricing-card">
+          <h3>Business</h3>
+          <div class="price">$49<span>/month</span></div>
+          <ul>
+            <li>✓ Everything in Pro</li>
+            <li>✓ Dedicated account manager</li>
+            <li>✓ Custom contracts</li>
+            <li>✓ API access</li>
+          </ul>
+          <button class="dark-button plan-btn" type="button" data-plan="Business ($49/month)">Select Business</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="faq">
+      <div class="center-head">
+        <div class="eyebrow">QUESTIONS &amp; ANSWERS</div>
+        <h2>Frequently asked <em>questions.</em></h2>
+        <p>Everything you need to know before you start.</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>How does escrow work?</summary>
+          <p>The client funds a milestone, the funds stay held securely while work is in progress, and release happens after approval.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How do I post a job?</summary>
+          <p>Click “+ Post a job” in the navigation bar, fill in the project details, and publish it directly to the backend database.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How does the Electron Desktop App work?</summary>
+          <p>The Electron desktop wrapper launches the local Node.js backend server automatically and provides native file export and OS notifications.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="cta container">
+      <div>
+        <div class="eyebrow light">YOUR NEXT PROJECT STARTS HERE</div>
+        <h2>Make good work happen<br>with <em>Workgrid.</em></h2>
+        <p>Bring great people and meaningful projects together.</p>
+      </div>
+      <button class="white-button" id="ctaSignupBtn" type="button">Create your free account ↗</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-main">
+      <a class="logo" href="#"><i>▦</i> workgrid<span>.</span></a>
+      <p>Work better, together. Full-Stack Web &amp; Electron Desktop Workspace.</p>
+      <small>© 2026 Workgrid. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- ===== TEMPLATES (Zero HTML in JS) ===== -->
+  <template id="jobCardTemplate">
+    <article class="job-card">
+      <div class="job-top">
+        <b class="job-icon">✳</b>
+        <small class="job-posted"></small>
+      </div>
+      <label class="job-category-label"></label>
+      <h3 class="job-title"></h3>
+      <p class="job-desc"></p>
+      <div class="tags job-tags"></div>
+      <div class="job-bottom">
+        <div>
+          <small>PROJECT BUDGET</small>
+          <strong class="job-budget"></strong>
+        </div>
+        <div class="job-actions">
+          <button class="arrow-btn" type="button" aria-label="View project details">↗</button>
+          <button class="apply-btn" type="button">Apply</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <template id="tagTemplate">
+    <span class="tag-item"></span>
+  </template>
+
+  <template id="chatMsgTemplate">
+    <div class="chat-bubble"></div>
+  </template>
+
+  <template id="directoryItemTemplate">
+    <div class="directory-card">
+      <div class="directory-top">
+        <b class="person"></b>
+        <div>
+          <strong class="dir-name"></strong>
+          <small class="dir-role"></small>
+        </div>
+        <span class="dir-rate"></span>
+      </div>
+      <p class="dir-bio"></p>
+      <div class="tags dir-tags"></div>
+      <button class="primary small dir-select-btn" type="button">View &amp; Hire ↗</button>
+    </div>
+  </template>
+
+  <!-- ===== MODALS ===== -->
+  <div class="modal-overlay" id="authModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" data-close-modal="authModal" aria-label="Close">×</button>
+      <div class="modal-tabs">
+        <button class="modal-tab active" type="button" data-tab="login">Log in</button>
+        <button class="modal-tab" type="button" data-tab="signup">Sign up</button>
+      </div>
+      <h2 id="authTitle">Welcome back</h2>
+      <form class="auth-form" id="loginForm">
+        <label>Email<input id="loginEmail" type="email" required placeholder="you@example.com"></label>
+        <label>Password<input id="loginPassword" type="password" required placeholder="••••••••"></label>
+        <button class="primary" type="submit">Log in ↗</button>
+      </form>
+      <form class="auth-form" id="signupForm" hidden>
+        <label>Full name<input id="signupName" type="text" required placeholder="Your name"></label>
+        <label>Role
+          <select id="signupRole">
+            <option value="freelancer">Freelancer (Find work)</option>
+            <option value="client">Client (Hire talent)</option>
+          </select>
+        </label>
+        <label>Email<input id="signupEmail" type="email" required placeholder="you@example.com"></label>
+        <label>Password<input id="signupPassword" type="password" required minlength="4" placeholder="Create a password"></label>
+        <button class="primary" type="submit">Create account ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="jobModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="jobModalTitle">
+      <button class="modal-close" data-close-modal="jobModal" aria-label="Close">×</button>
+      <div class="eyebrow">PROJECT DETAILS</div>
+      <h2 id="jobModalTitle">Project title</h2>
+      <p id="jobModalDesc"></p>
+      <div class="modal-meta">
+        <div><small>BUDGET</small><strong id="jobModalBudget"></strong></div>
+        <div><small>CATEGORY</small><strong id="jobModalCategory"></strong></div>
+        <div><small>POSTED</small><strong id="jobModalPosted"></strong></div>
+      </div>
+      <div class="tags" id="jobModalTags"></div>
+      <form class="auth-form proposal-form" id="proposalForm">
+        <label>Your proposed bid (USD)<input id="proposalBid" type="number" min="20" required placeholder="500"></label>
+        <label>Cover note<textarea id="proposalNote" rows="3" required placeholder="Briefly explain your approach and timeline..."></textarea></label>
+        <button class="primary" id="jobModalApply" type="submit">Submit proposal ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="postJobModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="postJobTitle">
+      <button class="modal-close" data-close-modal="postJobModal" aria-label="Close">×</button>
+      <div class="eyebrow">CREATE PROJECT</div>
+      <h2 id="postJobTitle">Post a new project</h2>
+      <form class="auth-form" id="postJobForm">
+        <label>Project title<input id="newJobTitle" type="text" required placeholder="e.g. Build an e-commerce checkout flow"></label>
+        <label>Category
+          <select id="newJobCategory">
+            <option value="design">Design &amp; Creative</option>
+            <option value="development">Development &amp; IT</option>
+            <option value="writing">Writing &amp; Content</option>
+            <option value="marketing">Marketing</option>
+            <option value="business">Business</option>
+            <option value="ai">AI Services</option>
+          </select>
+        </label>
+        <label>Budget range<input id="newJobBudget" type="text" required placeholder="e.g. $500 – $850"></label>
+        <label>Skills (comma separated)<input id="newJobTags" type="text" required placeholder="React, Node.js, UI/UX"></label>
+        <label>Project description<textarea id="newJobDesc" rows="3" required placeholder="Describe deliverables, goals, and timeline..."></textarea></label>
+        <button class="primary" type="submit">Publish project ↗</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="profileModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="profileModalTitle">
+      <button class="modal-close" data-close-modal="profileModal" aria-label="Close">×</button>
+      <div class="eyebrow">FREELANCER PROFILE</div>
+      <h2 id="profileModalTitle">Name</h2>
+      <p id="profileModalRole"></p>
+      <p id="profileModalBio"></p>
+      <div class="modal-meta">
+        <div><small>RATING</small><strong id="profileModalRating">★ 4.9</strong></div>
+        <div><small>PROJECTS</small><strong id="profileModalProjects">28 completed</strong></div>
+        <div><small>HOURLY RATE</small><strong id="profileModalRate">$55/hr</strong></div>
+      </div>
+      <div class="tags" id="profileModalTags"></div>
+      <button class="primary" id="hireFreelancerBtn" type="button">Send hire invite ↗</button>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="directoryModal" aria-hidden="true">
+    <div class="modal modal-wide" role="dialog" aria-modal="true" aria-labelledby="directoryModalTitle">
+      <button class="modal-close" data-close-modal="directoryModal" aria-label="Close">×</button>
+      <div class="eyebrow">VERIFIED TALENT</div>
+      <h2 id="directoryModalTitle">Freelancer directory</h2>
+      <div class="directory-grid" id="directoryGrid"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <button class="chat-launch" id="chatLaunch" aria-label="Open chatbot">☏<i></i></button>
+  <section class="chat-window" id="chatWindow" aria-label="Workgrid chatbot">
+    <div class="chat-header">
+      <b class="bot-icon">✦</b>
+      <div><strong>Grid Assistant</strong><small>● Usually replies instantly</small></div>
+      <button id="chatClose" aria-label="Close chatbot">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="bot-message">Hi there! I’m Grid, your Workgrid assistant. Ask me about escrow, milestones, posting jobs, or currency rates.</div>
+      <div class="quick-questions">
+        <button type="button">How does escrow work?</button>
+        <button type="button">How do I post a job?</button>
+        <button type="button">What are milestones?</button>
+      </div>
+    </div>
+    <form class="chat-form" id="chatForm">
+      <input id="chatInput" placeholder="Ask me anything..." autocomplete="off">
+      <button type="submit">➤</button>
+    </form>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
